@@ -1,0 +1,20 @@
+# Caddy — root-path deployment (chat at https://chat.example.com/)
+# config.json: "url_prefix": "" and "public_base_url": "https://chat.example.com"
+chat.example.com {
+	encode zstd gzip
+
+	# Optional remote-desktop channel (only when the desktop module is on):
+	# the gateway path lives under the site root so the browser sends the
+	# chat session cookie; forward_auth asks the app to admit owners only.
+	handle_path /vnc/* {
+		forward_auth 127.0.0.1:8765 {
+			uri /auth/check-desktop
+			copy_headers Cookie
+		}
+		reverse_proxy 127.0.0.1:6080
+	}
+
+	handle {
+		reverse_proxy 127.0.0.1:8765
+	}
+}

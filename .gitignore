@@ -1,0 +1,17 @@
+chat.db*
+members.json
+tokens.json
+nav-auth.json
+claim.json
+claim-payload.json
+config.json
+uploads/
+avatars/
+backgrounds/
+cardbgs/
+sessions.json
+*-token.json
+*-web.json
+watch-state.json
+__pycache__/
+*.bak-*

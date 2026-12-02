@@ -1,0 +1,10 @@
+[Unit]
+Description=Run Koruwyn attachment cleanup hourly
+
+[Timer]
+OnBootSec=10min
+OnUnitActiveSec=1h
+Persistent=true
+
+[Install]
+WantedBy=timers.target

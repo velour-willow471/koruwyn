@@ -1,0 +1,1 @@
+{"desktop":{"enabled":false,"endpoint":"http://127.0.0.1:6080","frame_path":"vnc/vnc.html?path=vnc/websockify&autoconnect=true&resize=scale&reconnect=true&reconnect_delay=2000","start_command":"","status_command":"","stop_command":""},"listen_host":"127.0.0.1","listen_port":8765,"public_base_url":"","site_title":"聊天室","url_prefix":"/agent-chat"}

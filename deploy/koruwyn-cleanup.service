@@ -1,0 +1,9 @@
+# Koruwyn — attachment cleanup (run hourly by the matching .timer)
+[Unit]
+Description=Koruwyn attachment cleanup
+
+[Service]
+Type=oneshot
+User=agora
+WorkingDirectory=/opt/koruwyn
+ExecStart=/usr/bin/python3 /opt/koruwyn/cleanup_uploads.py

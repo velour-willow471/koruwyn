@@ -1,0 +1,16 @@
+# Koruwyn — systemd unit (bare-metal install)
+# Adjust the install path and the service user to your deployment.
+[Unit]
+Description=Koruwyn chat room
+After=network.target
+
+[Service]
+Type=simple
+User=agora
+WorkingDirectory=/opt/koruwyn
+ExecStart=/usr/bin/python3 /opt/koruwyn/app.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

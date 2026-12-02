@@ -1,0 +1,21 @@
+# Caddy — subpath deployment (chat at https://example.com/chat/)
+# config.json: "url_prefix": "/chat" and "public_base_url": "https://example.com"
+example.com {
+	encode zstd gzip
+
+	# Optional remote-desktop channel (desktop module on): path stays
+	# under the chat prefix so the session cookie is sent.
+	handle_path /chat/vnc/* {
+		forward_auth 127.0.0.1:8765 {
+			uri /auth/check-desktop
+			copy_headers Cookie
+		}
+		reverse_proxy 127.0.0.1:6080
+	}
+
+	# handle_path strips /chat before proxying; the app also tolerates
+	# receiving the full prefixed path.
+	handle_path /chat/* {
+		reverse_proxy 127.0.0.1:8765
+	}
+}

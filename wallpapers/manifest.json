@@ -1,0 +1,17 @@
+{
+  "purpose": "Login-page wallpapers (item 61). Fixed curated set of 10, self-hosted. ONLY these 10 images may live in this directory: when the set is swapped, upload the new files, update the SLIDES list in app.py, then delete every file not in the new set in the same change. No scheduled refresh exists, so there is no periodic cleanup job; if a refresh is ever added, cleanup must run on the same cycle.",
+  "cap": "10 images (wp01.jpg..wp10.jpg) + this manifest",
+  "updated": "2026-11-29",
+  "images": [
+    {"file": "wp01.jpg", "title": "山湖倒影 · 布莱耶斯湖（意大利）", "author": "Sara Rubini", "source": "Pexels", "page": "https://www.pexels.com/photo/9389047/"},
+    {"file": "wp02.jpg", "title": "广州夜色 · 珠江与猎德大桥", "author": "Dairui Chen", "source": "Unsplash", "page": "https://unsplash.com/photos/ju5tx5zl_as", "verified_via": "Wikimedia Commons file page (Unsplash archive, CC0)"},
+    {"file": "wp03.jpg", "title": "山湖 · 厄希嫩湖（瑞士，竖幅）", "author": "Nanda Gopal Lakshman", "source": "Pexels", "page": "https://www.pexels.com/photo/27667695/"},
+    {"file": "wp04.jpg", "title": "森林雾 · 厄尔巴岛 Monte Perone", "author": "Chris Barbalis", "source": "Unsplash", "page": "https://unsplash.com/photos/QDPo00WyGXg", "verified_via": "Wikimedia Commons file page (Unsplash archive, CC0)"},
+    {"file": "wp05.jpg", "title": "城市夜色 · 芝加哥湖畔", "author": "Bhargava Marripati", "source": "Pexels", "page": "https://www.pexels.com/photo/2155985/"},
+    {"file": "wp06.jpg", "title": "海岸 · 沙滩与海浪", "author": "Sean Oulashin", "source": "Unsplash", "page": "https://unsplash.com/photos/KMn4VEeEPR8"},
+    {"file": "wp07.jpg", "title": "星空雪山 · 湖面倒影（安第斯）", "author": "Photo Tours Peru", "source": "Pexels", "page": "https://www.pexels.com/photo/20464631/"},
+    {"file": "wp08.jpg", "title": "Kirkjufell 山湖倒影（冰岛）", "author": "Ivars Krutainis", "source": "Unsplash", "page": "https://unsplash.com/photos/z_L0sZoxlCk", "verified_via": "Wikimedia Commons file page (Unsplash archive, CC0)"},
+    {"file": "wp09.jpg", "title": "雾中山湖 · 里拉山（保加利亚）", "author": "Bob Krustev", "source": "Pexels", "page": "https://www.pexels.com/photo/163915/"},
+    {"file": "wp10.jpg", "title": "日落云山 · Hidden Lake Lookout", "author": "Nitish Meena", "source": "Unsplash", "page": "https://unsplash.com/photos/RbbdzZBKRDY", "verified_via": "Wikimedia Commons file page (Unsplash archive, CC0)"}
+  ]
+}
